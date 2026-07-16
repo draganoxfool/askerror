@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "askerror"
+version = "0.1.0"
+description = "Beautiful, contextual Python error explanations — offline, automatic, actionable"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+
+authors = [
+  {name = "Muneeb Arshad"},
+]
+
+dependencies = [
+  "rich>=13.0.0",
+  "easydotdict>=1.0.0",
+]
+
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.8",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Debuggers",
+]
+
+[project.urls]
+Homepage = "https://github.com/muneeb/askerror"
+Source = "https://github.com/muneeb/askerror"
+
+[project.scripts]
+askerror = "askerror.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["askerror*"]

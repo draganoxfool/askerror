@@ -1,5 +1,9 @@
 # askerror
 
+[![PyPI version](https://img.shields.io/pypi/v/askerror)](https://pypi.org/project/askerror/)
+[![Python versions](https://img.shields.io/pypi/pyversions/askerror)](https://pypi.org/project/askerror/)
+[![License](https://img.shields.io/pypi/l/askerror)](https://github.com/draganoxfool/askerror/blob/main/LICENSE)
+
 **Beautiful, contextual Python error explanations — offline, automatic, actionable.**
 
 Instead of a raw traceback:
